@@ -61,7 +61,7 @@ GitHubからソースコードを取得するために、GitHubアカウント�
 
 https://github.com/
 
-### ソースファイルの取得
+### クローンの取得
 
 Eclipseを開いたら画面上部のメニューから[ファイル]>[インポート]>[Git]>[Gitからプロジェクト]　を選択し[次へ]をクリックします。
 [URIの複製]を選択し、[次へ]をクリックします。
@@ -83,3 +83,20 @@ master以外のチェックを外して[次へ]をクリックします。
 [一般的なプロジェクトしてインポート]を指定して[完了]をクリックします。
 
 ![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse03.png)
+
+### プロジェクトの作成
+
+先ほどと同じように、画面上部のメニューから[ファイル]>[インポート]>[Git]>[Gitからプロジェクト]　を選択し[次へ]をクリックします。
+今度は、[既存のローカル・リポジトリ]を選択し、[次へ]をクリックします。
+
+先ほど作成した「ChatToolForBeginners」が選択できるので、選択して[次へ]をクリックします。
+
+![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse04.png)
+
+プロジェクトをインポートに使用するウィザートを選択で、
+[一般的なプロジェクトしてインポート]と[chat-tutorial]指定して[次へ]をクリックします。
+
+![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse05.png)
+
+プロジェクト名は、[chat-tutorial]であることを確認し[完了]をクリックします。
+
