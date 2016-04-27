@@ -65,7 +65,20 @@ https://github.com/
 Eclipseを開いたら画面上部のメニューから[ファイル]>[インポート]>[Git]>[Gitからプロジェクト]　を選択し[次へ]をクリックします。
 [URIの複製]を選択し、[次へ]をクリックします。
 
-URI:https://github.com/java-women/ChatToolForBeginners.git
-ユーザー：GitHubアカウント名
-パスワード：GitHubアカウントパスワード
+下記の通り入力して[次へ]をクリックします。<br>
+URI:https://github.com/java-women/ChatToolForBeginners.git<br>
+ユーザー：GitHubアカウント名<br>
+パスワード：GitHubアカウントパスワード<br>
 
+![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse01.png)
+
+[次へ]をクリックします。
+master以外のチェックを外して[次へ]をクリックします。
+
+![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse02.png)
+
+ソースコードのクローンを保管する場所を指定して[次へ]をクリックします。
+プロジェクトをインポートに使用するウィザートを選択で、
+[一般的なプロジェクトしてインポート]を指定して[完了]をクリックします。
+
+![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse03.png)
