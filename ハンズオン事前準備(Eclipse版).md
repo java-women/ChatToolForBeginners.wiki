@@ -31,16 +31,24 @@ Pleiadesプラグインをダウンロードしてください。
 
 http://mergedoc.osdn.jp/
 
-圧縮されたPleiadesファイルを展開後、readmeに記載の手順に従ってeclipseにPleiadesプラグインをインストールしてください。
+圧縮されたPleiadesファイルを展開後、readme_pleiades.txtに記載の手順に従ってeclipseにPleiadesプラグインをインストールしてください。
 
 ======
-[readmeに記載の内容（最低限やることを抜粋）] <br>
+[readme_pleiades.txtに記載の内容（最低限やることを抜粋）] <br>
 pleiadesフォルダのpluginsフォルダの中身を、eclipseフォルダのpluginsフォルダに
 pleiadesフォルダのfeaturesフォルダの中身を、eclipseフォルダのfeaturesフォルダにそれぞれコピーします。
 
 次に、eclipse.iniの最終行に配置したファイルの一つpleiades.jarが置いてあるパスを下記の通り設定します。
 
 >-javaagent:"eclipseプラグインフォルダのフルパス"/plugins/jp.sourceforge.mergedoc.pleiades/pleiades.jar
+
+下記のエラーが表示されて起動できない場合は、
+"Eclipse.app"は壊れているため開けません。"ゴミ箱"に入れる必要があります
+一旦、[システム環境設定]-[セキュリティとプライバシー]-[一般]で、ダウンロードしたアプリケーションの実行許可を一旦「すべてのアプリケーションを許可」に設定して、Eclipseの起動を確認してください。
+
+**注意**<br>
+**Eclipseの起動が確認できたら、先ほどシステム環境設定でセキュリティ設定したものを元に戻すことを推奨します**
+**一度実行されたら、セキュリティ設定を元に戻しても以降はEclipseの起動は可能です。**
 
 ======
 
@@ -53,4 +61,11 @@ GitHubからソースコードを取得するために、GitHubアカウント�
 https://github.com/
 
 ### ソースファイルの取得
+
+Eclipseを開いたら画面上部のメニューから[ファイル]>[インポート]>[Git]>[Gitからプロジェクト]　を選択し[次へ]をクリックします。
+[URIの複製]を選択し、[次へ]をクリックします。
+
+URI:https://github.com/java-women/ChatToolForBeginners.git
+ユーザー：GitHubアカウント名
+パスワード：GitHubアカウントパスワード
 
