@@ -37,6 +37,8 @@ https://github.com/
 
 ### クローンの取得
 
+IntelliJを起動したら画面上部のメニューから[File]>[New]>[Project from Version Control]>[GitHub]　を選択します。
+「Login to GitHub」モーダルに登録したGiHubのログインIDとパスワードを入力し、[Login]をクリックします。
 
 ### プロジェクトの作成
 
