@@ -28,11 +28,35 @@ http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 ### 環境変数の設定
 
-Windosはコマンドプロンプト、Macはターミナルを起動し、下記のコマンドを実行してください。
+### Windowsの場合
+
+[Windowsキー+X]>[コントロールパネル]>[システムとセキュリティ]>[システム]>[システムの詳細設定]　を選択します。
+
+[システムのプロパティ]モーダルで[環境変数]をクリックしてください。
+
+[システム環境変数]欄の[新規]をクリックし、下記を入力して[OK]をクリックしてください。
 
 ```
-# set JAVA_HOME=[Javaインストールディレクトリ]/bin
-# set Path=%Path%;%JAVA_HOME%
+変数名：JAVA_HOME
+変数値：[Javaインストールディレクトリ]
+```
+
+[システム環境変数]欄から[Path]を選択し、[編集]をクリックしてください。
+
+[新規]をクリックし、下記を入力して[OK]をクリックしてください。
+
+```
+%JAVA_HOME%\bin
+```
+
+### Macの場合
+[~/.bashrc]を開き、下記を末尾に追記してください。
+
+```
+JAVA_HOME=[Javaインストールディレクトリ]
+export JAVA_HOME
+Path=%Path%;%JAVA_HOME%
+export Path
 ```
 
 ## 準備2．Gitのインストール
