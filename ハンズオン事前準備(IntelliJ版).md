@@ -35,6 +35,11 @@ GitHubからソースコードを取得するために、GitHubアカウント�
 
 https://github.com/
 
+### GitHubにSSHKey設定
+
+下記の手順に従ってSSH Keyを設定してください。
+https://help.github.com/articles/generating-an-ssh-key/
+
 ### クローンの取得
 
 IntelliJを起動したら画面上部のメニューから[File]>[New]>[Project from Version Control]>[GitHub]　を選択します。
