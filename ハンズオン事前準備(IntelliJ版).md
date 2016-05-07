@@ -5,12 +5,13 @@ JJUG会場にはWifiがありません。
 
 大きく分けて必要な手順は下記の3つです
 
-1. Javaをインストール 
-2. Gitをインストール 
+1. Javaのインストール 
+2. Gitのインストール 
 3. 統合開発環境（IDE）のインストール
 4. GitHubから演習用プロジェクトのクローンしてビルドする
+5. GitHubから演習用プロジェクトのダウンロートしてビルドする(GitHubアカウントがない人向け)
 
-## 準備1．Javaをインストール
+## 準備1．Javaのインストール
 
 ### Javaのダウンロド
 
@@ -61,11 +62,29 @@ export Path
 
 ## 準備2．Gitのインストール
 
-## 準備1.統合開発環境（IDE）のダウンロード
+### Windowsの場合
 
-下記より、Downloadボタンの横のリストからOSを選択してCommunity版のIntelliJを入手してください。
+下記より、インストーラをダウンロードして実行してください。
+
+基本的にはデフォルト設定のままで大丈夫です。
+
+https://git-scm.com/
+
+### Macの場合
+
+下記のコマンドを実行してください。
+
+```command
+brew install git
+```
+
+## 準備3.統合開発環境（IDE）のダウンロード
+
+下記より、インストーラをダウンロードしてください。
 
 https://www.jetbrains.com/idea/#chooseYourEdition
+
+※Community版を入手してください。
 
 ## 準備3．統合開発環境（IDE）のインストール
 
@@ -77,7 +96,7 @@ https://www.jetbrains.com/idea/#chooseYourEdition
 
 ### Macの場合
 
-準備1で入手したファイル開いてIntelliJ IDEAをアプリケーションフォルダにドラッグ&ドロップしてください
+準備1で入手したファイル開いてIntelliJ IDEAをアプリケーションフォルダにドラッグ&ドロップしてください。
 
 ## 準備4.GitHubから演習用プロジェクトのクローンしてビルドする
 
@@ -85,17 +104,45 @@ https://www.jetbrains.com/idea/#chooseYourEdition
 
 ### GitHubアカウントの取得
 GitHubからソースコードを取得するために、GitHubアカウントが必要です。
+
 もし、アカウントをお持ちでなければ下記より作成してください。
 
 https://github.com/
 
+### Gitの設定
+
+IntelliJを起動したら画面上部のメニューから[File]>[Settings]　を選択します。
+
+[Version Control]>[Git]　を選択します。
+
+[Path to Git executable]　に準備2でインストールしたGitのパスを設定し、[OK]をクリックしてください。
+
 ### クローンの取得
 
 IntelliJを起動したら画面上部のメニューから[File]>[New]>[Project from Version Control]>[GitHub]　を選択します。
-「Login to GitHub」モーダルに登録したGiHubのログインIDとパスワードを入力し、[Login]をクリックします。
 
-### プロジェクトの作成
+[Login to GitHub]モーダルに登録したGiHubのログインIDとパスワードを入力し、[Login]をクリックします。
 
-## 準備5.GitHubから演習用のプロジェクトをダウンロードしてビルドする
+[Clone Repository]モーダルに下記を設定し、[Clone]をクリックしてください。
+
+```settings
+Git Repository URL：https://github.com/java-women/ChatToolForBeginners.git
+Parent Directory：[任意のディレクトリ]
+Directory Name：ChatToolForBeginners
+```
+
+[Import Project]モーダルで[Import project from external model]>[maven]を選択し、[Next]をクリックしてください。
+
+[Search for projects recursively]にチェックを入れ、[Next]をクリックしてください。
+
+その後は、デフォルト設定のまま進めてください。
+
+### プロジェクトのJava設定
+
+[File]>[Project Structure]を選択してください。
+
+[New]>[JDK]を選択し、手順1でインストールしたJavaのパスを設定し、[OK]をクリックしてください。
+
+## 準備5.GitHubから演習用プロジェクトのダウンロートしてビルドする
 
 ### プロジェクトの取得
