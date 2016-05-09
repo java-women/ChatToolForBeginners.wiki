@@ -146,3 +146,18 @@ Directory Name：ChatToolForBeginners
 ## 準備5.GitHubから演習用プロジェクトのダウンロートしてビルドする
 
 ### プロジェクトの取得
+
+下記のリンクからプロジェクトをダウンロードしてください。
+
+https://github.com/java-women/ChatToolForBeginners/archive/master.zip
+
+ダウンロードしたZIPファイルを解凍してください。
+
+### プロジェクトのビルド
+
+chat-tutorial\pom.xml をIntelliJでに開いてください。
+
+自動でビルドが行われます。
+
+※GitHub上のソースが変更になった場合、再度本手順を実施する必要があるため、GitHubアカウントでの作業を推奨します。
+
