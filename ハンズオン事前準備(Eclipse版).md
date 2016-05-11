@@ -126,7 +126,7 @@ https://github.com/java-women/ChatToolForBeginners/archive/master.zip
 
 ダウンロードしたZIPファイルを解凍してください。
 
-### プロジェクトのインポート
+### プロジェクトのビルド
 
 画面上部のメニューから[ファイル]>[インポート]>[Maven]>[既存のMevenプロジェクト]を選択してください。
 
