@@ -55,6 +55,13 @@ _"Eclipse.app"は壊れているため開けません。"ゴミ箱"に入れる�
 **Eclipseの起動が確認できたら、先ほどシステム環境設定でセキュリティ設定したものを元に戻すことを推奨します**
 **一度実行されたら、セキュリティ設定を元に戻しても以降はEclipseの起動は可能です。**
 
+準備1.5_Springプラグインのインストール
+
+今回SpringBootを利用するにあたり、Spring Tool Suite(STS)プラグインのインストールします。
+Eclipseを立ち上げ画面上部のメニューから[ヘルプ]>[Eclipseマーケットプレース]を選択する。
+「STS」を検索し、Spring Tool Suite(STS) for Eclipseをインストールする。
+
+![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse06.png)
 
 
 ## 準備２.GitHubから演習用プロジェクトのクローンしてビルドする
@@ -103,4 +110,3 @@ master以外のチェックを外して[次へ]をクリックします。
 ![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse05.png)
 
 プロジェクト名は、[chat-tutorial]であることを確認し[完了]をクリックします。
-
