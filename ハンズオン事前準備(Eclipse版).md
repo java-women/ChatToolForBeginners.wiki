@@ -6,6 +6,8 @@ JJUG会場にはWifiがありません。
 
 1. 統合開発環境（IDE）をインストール
 2. GitHubから演習用プロジェクトのクローンしてビルドする
+３. GitHubから演習用プロジェクトのダウンロートしてビルドする(GitHubアカウントがない人向け)
+
 
 ## 準備１.統合開発環境（IDE）のインストール
 
@@ -64,6 +66,8 @@ Eclipseを立ち上げ画面上部のメニューから[ヘルプ]>[Eclipseマ�
 
 ![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse06.png)
 
+インストール後は、指示に従ってEclipseを再起動してください。
+
 
 ## 準備２.GitHubから演習用プロジェクトのクローンしてビルドする
 
@@ -111,3 +115,22 @@ master以外のチェックを外して[次へ]をクリックします。
 ![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse05.png)
 
 プロジェクト名は、[chat-tutorial]であることを確認し[完了]をクリックします。
+
+## 準備３.GitHubから演習用プロジェクトのダウンロートしてビルドする(GitHubアカウントがない人向け)
+
+### プロジェクトの取得
+
+下記のリンクからプロジェクトをダウンロードしてください。
+
+https://github.com/java-women/ChatToolForBeginners/archive/master.zip
+
+ダウンロードしたZIPファイルを解凍してください。
+
+### プロジェクトのインポート
+
+画面上部のメニューから[ファイル]>[インポート]>[Maven]>[既存のMevenプロジェクト]を選択してください。
+
+ルートディレクトリに、先ほど展開したフォルダから「ChatToolForBeginners/chat-tutorial/pom.xml」を選択し、[完了]をクリック。
+
+
+
