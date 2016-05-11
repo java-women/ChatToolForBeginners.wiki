@@ -1,4 +1,3 @@
-# 修正中！
 ## はじめに
 JJUG会場にはWifiがありません。
 事前に必要なツール・ソースコードを準備の上、参加お願いします。
@@ -59,7 +58,9 @@ _"Eclipse.app"は壊れているため開けません。"ゴミ箱"に入れる�
 
 今回SpringBootを利用するにあたり、Spring Tool Suite(STS)プラグインのインストールします。
 Eclipseを立ち上げ画面上部のメニューから[ヘルプ]>[Eclipseマーケットプレース]を選択する。
-「STS」を検索し、Spring Tool Suite(STS) for Eclipseをインストールする。
+「STS」を検索し、Spring Tool Suite(STS) for Eclipseをインストールしてください。
+・選択されたフィーチャーはデフォルトのまま（全部選択された状態）で「確認」ボタンをクリックしてください。
+・ライセンスについては、同意しますを選択し「完了」ボタンをクリックしてください。
 
 ![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse06.png)
 
