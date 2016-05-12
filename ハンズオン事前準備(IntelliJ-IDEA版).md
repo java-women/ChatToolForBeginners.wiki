@@ -156,7 +156,7 @@ Directory Name：ChatToolForBeginners
 
 ## 準備4b.GitHubから演習用プロジェクトのダウンロートしてビルドする  
 
-**※GitHub上のソースに変更が入った場合、以下の手順を再度実施する必要があります。準備4aを推奨します。**
+**※GitHub上のソースに変更が入った場合、以下の手順を再度実施する必要があります。[準備4a](https://github.com/java-women/ChatToolForBeginners/wiki/%E3%83%8F%E3%83%B3%E3%82%BA%E3%82%AA%E3%83%B3%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99(IntelliJ-IDEA%E7%89%88)#%E6%BA%96%E5%82%994agithub%E3%81%8B%E3%82%89%E6%BC%94%E7%BF%92%E7%94%A8%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%B3%E3%81%97%E3%81%A6%E3%83%93%E3%83%AB%E3%83%89)を推奨します。**
 
 ### 4b-1. プロジェクトの取得  
 
@@ -171,4 +171,3 @@ https://github.com/java-women/ChatToolForBeginners/archive/master.zip
 chat-tutorial\pom.xml をIntelliJでに開いてください。  
 
 自動でビルドが行われます。  
-
