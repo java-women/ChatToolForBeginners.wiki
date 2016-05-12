@@ -111,7 +111,7 @@ https://www.jetbrains.com/idea/#chooseYourEdition
 
 ## 準備4a.GitHubから演習用プロジェクトのクローンしてビルド  
 
-**※GitHubアカウントで作業することを推奨しますが、GitHubアカウントを作成したくない方は手順5を実施してください。**  
+**※GitHubアカウントで作業することを推奨しますが、GitHubアカウントを作成したくない方は準備4bを実施してください。**  
 
 ### 4a-1. GitHubアカウントの取得  
 GitHubからソースコードを取得するために、GitHubアカウントが必要です。  
