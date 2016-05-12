@@ -9,7 +9,8 @@ JJUG会場にはWifiがありません。
 OR GitHubから演習用プロジェクトのダウンロートしてビルドする(GitHubアカウントがない方)  
 
 **やってみて不明点がある場合、**  
-Java女子部のTwitter([@java_women](https://twitter.com/java_women))またはDoorkeeper([お問い合わせ](https://javajo.doorkeeper.jp/contact/new))より遠慮なく質問してください！  
+Java女子部のTwitter([@java_women](https://twitter.com/java_women))またはDoorkeeper([お問い合わせ](https://javajo.doorkeeper.jp/contact/new))より  
+**遠慮なく**質問してください！  
 
 ## 準備１.統合開発環境（IDE）のインストール
 
