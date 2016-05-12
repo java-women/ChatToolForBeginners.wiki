@@ -38,27 +38,27 @@ http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 #### Windowsの場合  
 
-[Windowsキー+X]>[コントロールパネル]>[システムとセキュリティ]>[システム]>[システムの詳細設定]　を選択します。  
+`[Windowsキー+X]`>`[コントロールパネル]`>`[システムとセキュリティ]`>`[システム]`>`[システムの詳細設定]`　を選択します。  
 
-[システムのプロパティ]モーダルで[環境変数]をクリックしてください。  
+`[システムのプロパティ]`モーダルで`[環境変数]`をクリックしてください。  
 
-[システム環境変数]欄の[新規]をクリックし、下記を入力して[OK]をクリックしてください。  
+`[システム環境変数]`欄の`[新規]`をクリックし、下記を入力して`[OK]`をクリックしてください。  
 
 ```
 変数名：JAVA_HOME
 変数値：[Javaインストールディレクトリ]
 ```
 
-[システム環境変数]欄から[Path]を選択し、[編集]をクリックしてください。  
+`[システム環境変数]`欄から`[Path]`を選択し、`[編集]`をクリックしてください。  
 
-[新規]をクリックし、下記を入力して[OK]をクリックしてください。  
+`[新規]`をクリックし、下記を入力して`[OK]`をクリックしてください。  
 
 ```
 %JAVA_HOME%\bin
 ```
 
 #### Macの場合
-[~/.bashrc]を開き、下記を末尾に追記してください。  
+`~/.bashrc`を開き、下記を末尾に追記してください。  
 
 ```
 JAVA_HOME=[Javaインストールディレクトリ]
@@ -122,19 +122,19 @@ https://github.com/
 
 ### 4a-2. Gitの設定  
 
-IntelliJを起動したら画面上部のメニューから[File]>[Settings]　を選択します。  
+IntelliJを起動したら画面上部のメニューから`[File]`>`[Settings]`を選択します。  
 
-[Version Control]>[Git]　を選択します。  
+`[Version Control]`>`[Git]`を選択します。  
 
-[Path to Git executable]　に準備2でインストールしたGitのパスを設定し、[OK]をクリックしてください。  
+`[Path to Git executable]`に準備2でインストールしたGitのパスを設定し、[OK]をクリックしてください。  
 
 ### 4a-3.クローンの取得  
 
-IntelliJを起動したら画面上部のメニューから[File]>[New]>[Project from Version Control]>[GitHub]　を選択します。  
+IntelliJ IDEAを起動したら画面上部のメニューから`[File]`>`[New]`>`[Project from Version Control]`>`[GitHub]`を選択します。  
 
-[Login to GitHub]モーダルに登録したGiHubのログインIDとパスワードを入力し、[Login]をクリックします。  
+`[Login to GitHub]`モーダルに登録したGiHubのログインIDとパスワードを入力し、`[Login]`をクリックします。  
 
-[Clone Repository]モーダルに下記を設定し、[Clone]をクリックしてください。  
+`[Clone Repository]`モーダルに下記を設定し、`[Clone]`をクリックしてください。  
 
 ```settings
 Git Repository URL：https://github.com/java-women/ChatToolForBeginners.git
@@ -142,17 +142,17 @@ Parent Directory：[任意のディレクトリ]
 Directory Name：ChatToolForBeginners
 ```
 
-[Import Project]モーダルで[Import project from external model]>[maven]を選択し、[Next]をクリックしてください。  
+`[Import Project]`モーダルで`[Import project from external model]`>`[maven]`を選択し、`[Next]`をクリックしてください。  
 
-[Search for projects recursively]にチェックを入れ、[Next]をクリックしてください。  
+`[Search for projects recursively]`にチェックを入れ、`[Next]`をクリックしてください。  
 
 その後は、デフォルト設定のまま進めてください。  
 
 ### 4a-4. プロジェクトのJava設定  
 
-[File]>[Project Structure]を選択してください。  
+`[File]`>`[Project Structure]`を選択してください。  
 
-[New]>[JDK]を選択し、手順1でインストールしたJavaのパスを設定し、[OK]をクリックしてください。  
+`[New]`>`[JDK]`を選択し、手順1でインストールしたJavaのパスを設定し、`[OK]`をクリックしてください。  
 
 ## 準備4b.GitHubから演習用プロジェクトのダウンロートしてビルドする  
 
@@ -168,6 +168,6 @@ https://github.com/java-women/ChatToolForBeginners/archive/master.zip
 
 ### 4b-2. プロジェクトのビルド  
 
-chat-tutorial\pom.xml をIntelliJでに開いてください。  
+chat-tutorial\pom.xml をIntelliJ IDEAで開いてください。  
 
 自動でビルドが行われます。  
