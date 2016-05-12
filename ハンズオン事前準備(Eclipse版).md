@@ -5,8 +5,8 @@ JJUG会場にはWifiがありません。
 大きく分けて必要な手順は下記の２つです  
 
 1. 統合開発環境（IDE）をインストール  
-1. GitHubから演習用プロジェクトのクローンしてビルドする(GitHubアカウントがある方)  
-OR GitHubから演習用プロジェクトのダウンロートしてビルドする(GitHubアカウントがない方)  
+1. GitHubから演習用プロジェクトのクローンしてビルド(GitHubアカウントがある方)  
+OR GitHubから演習用プロジェクトのダウンロートしてビルド(GitHubアカウントがない方)  
 
 **やってみて不明点がある場合、**  
 Java女子部のTwitter([@java_women](https://twitter.com/java_women))またはDoorkeeper([お問い合わせ](https://javajo.doorkeeper.jp/contact/new))より  
@@ -81,11 +81,13 @@ Eclipseを立ち上げ画面上部のメニューから[ヘルプ]>[Eclipseマ�
 
 =====
 
-## 準備２a.GitHubから演習用プロジェクトのクローンしてビルドする  
+## 準備２a.GitHubから演習用プロジェクトのクローンしてビルド  
+
+**※GitHubアカウントで作業することを推奨しますが、GitHubアカウントを作成したくない方は[準備2b](https://github.com/java-women/ChatToolForBeginners/wiki/%E3%83%8F%E3%83%B3%E3%82%BA%E3%82%AA%E3%83%B3%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99(Eclipse%E7%89%88)#%E6%BA%96%E5%82%992bgithub%E3%81%8B%E3%82%89%E6%BC%94%E7%BF%92%E7%94%A8%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%88%E3%81%97%E3%81%A6%E3%83%93%E3%83%AB%E3%83%89%E3%81%99%E3%82%8Bgithub%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%8C%E3%81%AA%E3%81%84%E4%BA%BA%E5%90%91%E3%81%91)を実施してください。**
 
 ### 2a-1. GitHubアカウントの取得  
 GitHubからソースコードを取得するために、GitHubアカウントが必要です。  
-もし、アカウントをお持ちでなければ下記より作成するか、[準備2b](https://github.com/java-women/ChatToolForBeginners/wiki/%E3%83%8F%E3%83%B3%E3%82%BA%E3%82%AA%E3%83%B3%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99(Eclipse%E7%89%88)#%E6%BA%96%E5%82%992bgithub%E3%81%8B%E3%82%89%E6%BC%94%E7%BF%92%E7%94%A8%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%88%E3%81%97%E3%81%A6%E3%83%93%E3%83%AB%E3%83%89%E3%81%99%E3%82%8Bgithub%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%8C%E3%81%AA%E3%81%84%E4%BA%BA%E5%90%91%E3%81%91)を実施してください。  
+もし、アカウントをお持ちでなければ下記より作成してください。
 
 https://github.com/  
 
@@ -134,7 +136,9 @@ master以外のチェックを外して[次へ]をクリックします。
 
 =====
 
-## 準備2b.GitHubから演習用プロジェクトのダウンロートしてビルドする(GitHubアカウントがない人向け)  
+## 準備2b.GitHubから演習用プロジェクトのダウンロートしてビルド  
+
+**※GitHub上のソースに変更が入った場合、以下の手順を再度実施する必要があります。[準備2a](https://github.com/java-women/ChatToolForBeginners/wiki/%E3%83%8F%E3%83%B3%E3%82%BA%E3%82%AA%E3%83%B3%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99(Eclipse%E7%89%88)#%E6%BA%96%E5%82%99%EF%BC%92agithub%E3%81%8B%E3%82%89%E6%BC%94%E7%BF%92%E7%94%A8%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%B3%E3%81%97%E3%81%A6%E3%83%93%E3%83%AB%E3%83%89%E3%81%99%E3%82%8B)を推奨します。**
 
 ### 2b-1. プロジェクトの取得  
 
