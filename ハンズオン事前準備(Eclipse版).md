@@ -57,7 +57,7 @@ pleiadesフォルダのfeaturesフォルダの中身を、eclipseフォルダの
 #### エラー？
 
 下記のエラーが表示されて起動できない場合は、  
-一旦、[システム環境設定]-[セキュリティとプライバシー]-[一般]で、ダウンロードしたアプリケーションの実行許可を一旦「すべてのアプリケーションを許可」に設定して、Eclipseの起動を確認してください。  
+一旦、`[システム環境設定]`-`[セキュリティとプライバシー]`-`[一般]`で、ダウンロードしたアプリケーションの実行許可を一旦「すべてのアプリケーションを許可」に設定して、Eclipseの起動を確認してください。  
 
 _"Eclipse.app"は壊れているため開けません。"ゴミ箱"に入れる必要があります_  
 
@@ -70,7 +70,7 @@ _"Eclipse.app"は壊れているため開けません。"ゴミ箱"に入れる�
 ### 1-3. Springプラグインのインストール  
 
 今回SpringBootを利用するにあたり、Spring Tool Suite(STS)プラグインのインストールします。  
-Eclipseを立ち上げ画面上部のメニューから[ヘルプ]>[Eclipseマーケットプレース]を選択する。  
+Eclipseを立ち上げ画面上部のメニューから`[ヘルプ]`>`[Eclipseマーケットプレース]`を選択する。  
 「STS」を検索し、Spring Tool Suite(STS) for Eclipseをインストールしてください。  
 ・選択されたフィーチャーはデフォルトのまま（全部選択された状態）で「確認」ボタンをクリックしてください。  
 ・ライセンスについては、同意しますを選択し「完了」ボタンをクリックしてください。  
@@ -95,10 +95,10 @@ https://github.com/
 
 ### 2a-2. クローンの取得  
 
-Eclipseを開いたら画面上部のメニューから[ファイル]>[インポート]>[Git]>[Gitからプロジェクト]　を選択し[次へ]をクリックします。  
-[URIの複製]を選択し、[次へ]をクリックします。  
+Eclipseを開いたら画面上部のメニューから`[ファイル]`>`[インポート]`>`[Git]`>`[Gitからプロジェクト]`を選択し`[次へ]`をクリックします。  
+[URIの複製]を選択し、`[次へ]`をクリックします。  
 
-下記の通り入力して[次へ]をクリックします。  
+下記の通り入力して`[次へ]`をクリックします。  
 URI:https://github.com/java-women/ChatToolForBeginners.git  
 ユーザー：GitHubアカウント名  
 パスワード：GitHubアカウントパスワード  
@@ -106,13 +106,13 @@ URI:https://github.com/java-women/ChatToolForBeginners.git
 ![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse01.png)  
 
 [次へ]をクリックします。  
-master以外のチェックを外して[次へ]をクリックします。  
+master以外のチェックを外して`[次へ]`をクリックします。  
 
 ![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse02.png)  
 
-ソースコードのクローンを保管する場所を指定して[次へ]をクリックします。  
+ソースコードのクローンを保管する場所を指定して`[次へ]`をクリックします。  
 プロジェクトをインポートに使用するウィザートを選択で、  
-[一般的なプロジェクトしてインポート]を指定して[完了]をクリックします。  
+`[一般的なプロジェクトしてインポート]`を指定して`[完了]`をクリックします。  
 
 ![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse03.png)  
 
@@ -120,19 +120,19 @@ master以外のチェックを外して[次へ]をクリックします。
 
 ### 2a-3. プロジェクトの作成  
 
-先ほどと同じように、画面上部のメニューから[ファイル]>[インポート]>[Git]>[Gitからプロジェクト]　を選択し[次へ]をクリックします。  
-今度は、[既存のローカル・リポジトリ]を選択し、[次へ]をクリックします。  
+先ほどと同じように、画面上部のメニューから`[ファイル]`>`[インポート]`>`[Git]`>`[Gitからプロジェクト]`を選択し`[次へ]`をクリックします。  
+今度は、`[既存のローカル・リポジトリ]`を選択し、`[次へ]`をクリックします。  
 
-先ほど作成した「ChatToolForBeginners」が選択できるので、選択して[次へ]をクリックします。  
+先ほど作成した「ChatToolForBeginners」が選択できるので、選択して`[次へ]`をクリックします。  
 
 ![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse04.png)  
 
 プロジェクトをインポートに使用するウィザートを選択で、  
-[一般的なプロジェクトしてインポート]と[chat-tutorial]指定して[次へ]をクリックします。  
+`[一般的なプロジェクトしてインポート]`と`[chat-tutorial]`指定して`[次へ]`をクリックします。  
 
 ![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse05.png)  
 
-プロジェクト名は、[chat-tutorial]であることを確認し[完了]をクリックします。  
+プロジェクト名は、`[chat-tutorial]`であることを確認し`[完了]`をクリックします。  
 
 =====
 
@@ -152,7 +152,7 @@ https://github.com/java-women/ChatToolForBeginners/archive/master.zip
 
 ### 2b-2. プロジェクトのビルド  
 
-画面上部のメニューから[ファイル]>[インポート]>[Maven]>[既存のMevenプロジェクト]を選択してください。  
+画面上部のメニューから`[ファイル]`>`[インポート]`>`[Maven]`>`[既存のMevenプロジェクト]`を選択してください。  
 
-ルートディレクトリに、先ほど展開したフォルダから「ChatToolForBeginners/chat-tutorial/pom.xml」を選択し、[完了]をクリックしてください。  
+ルートディレクトリに、先ほど展開したフォルダから「ChatToolForBeginners/chat-tutorial/pom.xml」を選択し、`[完了]`をクリックしてください。  
 
