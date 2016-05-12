@@ -7,6 +7,7 @@ JJUG会場にはWifiがありません。
 1. 統合開発環境（IDE）をインストール  
 1. GitHubから演習用プロジェクトのクローンしてビルド(GitHubアカウントがある方)  
 OR GitHubから演習用プロジェクトのダウンロートしてビルド(GitHubアカウントがない方)  
+1. 演習用プロジェクトの実行  
 
 **やってみて不明点がある場合、**  
 Java女子部のTwitter([@java_women](https://twitter.com/java_women))またはDoorkeeper([お問い合わせ](https://javajo.doorkeeper.jp/contact/new))より  
@@ -156,3 +157,6 @@ https://github.com/java-women/ChatToolForBeginners/archive/master.zip
 
 ルートディレクトリに、先ほど展開したフォルダから「ChatToolForBeginners/chat-tutorial/pom.xml」を選択し、`[完了]`をクリックしてください。  
 
+## 準備3.演習用プロジェクトの実行
+
+プロジェクトを右クリックし、`[Run As]`>`[Spring Boot App]`をクリックしてください。
