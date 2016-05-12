@@ -7,8 +7,9 @@ JJUG会場にはWifiがありません。
 1. Javaのインストール 
 1. Gitのインストール 
 1. 統合開発環境（IDE）のインストール
-1. GitHubから演習用プロジェクトのクローンしてビルド(GitHubアカウントがある方)
+1. GitHubから演習用プロジェクトのクローンしてビルド(GitHubアカウントがある方)  
 OR GitHubから演習用プロジェクトのダウンロートしてビルド(GitHubアカウントがない方)
+1. 演習用プロジェクトの実行
 
 **やってみて不明点がある場合、**  
 Java女子部のTwitter([@java_women](https://twitter.com/java_women))またはDoorkeeper([お問い合わせ](https://javajo.doorkeeper.jp/contact/new))より  
@@ -154,7 +155,7 @@ Directory Name：ChatToolForBeginners
 
 `[New]`>`[JDK]`を選択し、手順1でインストールしたJavaのパスを設定し、`[OK]`をクリックしてください。  
 
-## 準備4b.GitHubから演習用プロジェクトのダウンロートしてビルド  
+## 準備4b.GitHubから演習用プロジェクトのダウンロードしてビルド  
 
 **※GitHub上のソースに変更が入った場合、以下の手順を再度実施する必要があります。[準備4a](https://github.com/java-women/ChatToolForBeginners/wiki/%E3%83%8F%E3%83%B3%E3%82%BA%E3%82%AA%E3%83%B3%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99(IntelliJ-IDEA%E7%89%88)#%E6%BA%96%E5%82%994agithub%E3%81%8B%E3%82%89%E6%BC%94%E7%BF%92%E7%94%A8%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%B3%E3%81%97%E3%81%A6%E3%83%93%E3%83%AB%E3%83%89)を推奨します。**
 
@@ -171,3 +172,7 @@ https://github.com/java-women/ChatToolForBeginners/archive/master.zip
 chat-tutorial\pom.xml をIntelliJ IDEAで開いてください。  
 
 自動でビルドが行われます。  
+
+## 準備5.演習用プロジェクトの実行  
+
+画面右側の`[Maven Projects]`>`[chat-tutorial]`>`[Plugins]`>`[spring-boot]`>`[spring-boot:run]`をクリックしてください。
