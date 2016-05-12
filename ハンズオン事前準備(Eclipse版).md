@@ -164,5 +164,3 @@ https://github.com/java-women/ChatToolForBeginners/archive/master.zip
 コンソールに下記メッセージが表示されることを確認してください。
 
 _Application is running!_
-
-**お疲れ様でした。当日会えるのを楽しみにしています。**
