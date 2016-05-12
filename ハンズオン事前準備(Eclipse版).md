@@ -162,6 +162,7 @@ https://github.com/java-women/ChatToolForBeginners/archive/master.zip
 プロジェクトを右クリックし、`[実行]`>`[Spring Boot App]`をクリックしてください。
 
 コンソールに下記メッセージが表示されることを確認してください。
-'Application is running!'
+
+_Application is running!_
 
 **お疲れ様でした。当日会えるのを楽しみにしています。**
