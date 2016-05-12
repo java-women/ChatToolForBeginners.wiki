@@ -159,4 +159,9 @@ https://github.com/java-women/ChatToolForBeginners/archive/master.zip
 
 ## 準備3.演習用プロジェクトの実行
 
-プロジェクトを右クリックし、`[Run As]`>`[Spring Boot App]`をクリックしてください。
+プロジェクトを右クリックし、`[実行]`>`[Spring Boot App]`をクリックしてください。
+
+コンソールに下記メッセージが表示されることを確認してください。
+'Application is running!'
+
+**お疲れ様でした。当日会えるのを楽しみにしています。**
