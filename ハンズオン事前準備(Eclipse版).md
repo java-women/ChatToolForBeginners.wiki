@@ -164,3 +164,5 @@ https://github.com/java-women/ChatToolForBeginners/archive/master.zip
 コンソールに下記メッセージが表示されることを確認してください。
 
 _Application is running!_
+
+![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse07.png) 
