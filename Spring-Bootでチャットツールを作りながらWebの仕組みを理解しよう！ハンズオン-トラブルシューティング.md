@@ -6,13 +6,13 @@
 ## プロジェクトをインポートしたらコンパイルエラーが発生
 
 →Javaのバージョンは1.8になっていますか？
-　IntelliJの場合
-　　「File」→「Settings」を選択
-　　「Build,Extention,Deployment」→「BuildTools」→「Maven」→「Runner」を選択
-　　「JRE」の指定内容を確認
+・IntelliJの場合
+　「File」→「Settings」を選択
+　「Build,Extention,Deployment」→「BuildTools」→「Maven」→「Runner」を選択
+　「JRE」の指定内容を確認
 
-　Eclipseの場合
-　　※書きかけ※
+・Eclipseの場合
+　※書きかけ※
 
 ## 「pom.xml」からMavenを起動すると、エラーになる
 
