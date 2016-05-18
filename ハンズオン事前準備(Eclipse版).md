@@ -167,9 +167,3 @@ https://github.com/java-women/ChatToolForBeginners/archive/master.zip
 ## 準備3.演習用プロジェクトの実行
 
 プロジェクトを右クリックし、`[実行]`>`[Spring Boot App]`をクリックしてください。
-
-コンソールに下記メッセージが表示されることを確認してください。
-
-_Application is running!_
-
-![設定画像](https://github.com/java-women/ChatToolForBeginners/wiki/images/setupForEclipse07.png) 
